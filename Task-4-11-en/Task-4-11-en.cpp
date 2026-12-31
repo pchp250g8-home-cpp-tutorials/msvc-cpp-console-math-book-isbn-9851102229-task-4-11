@@ -23,7 +23,7 @@ int main(int argc, char* argv[])
         /* Check if this k satisfies the upper bound */
         if (k < r2 * n)
         {
-            std::cout << "Minimum number of participants (N):" << n;
+            std::cout << "Minimum number of participants (N):" << n << "\r\n";
             found = true;
         }
         else

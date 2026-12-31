@@ -2,6 +2,7 @@
 // Выполнение программы начинается и заканчивается здесь.
 
 #include <iostream>
+#include <locale>
 #include <math.h>
 
 int main(int argc, char* argv[])
@@ -12,6 +13,15 @@ int main(int argc, char* argv[])
     float r2 = i2 / 100; /*2-я обыкновенная дробь*/
     bool found = false; // Флаг наличия решения задачи
     unsigned int n = 0; // Число участников забега
+    // Установка русской локали для терминала Windows 11
+    // 1-й способ. Выплнить внешнюю команду.
+    system("chcp 65001 >nul");
+    // 2 - й способ. Вызов библиотечной функции.
+    setlocale(LC_ALL, "russian.65001");
+    // 3 - й способ. Создать переменную типа локали.
+    std::locale rus_locale = std::locale("russian.65001");
+    // 3 - й способ. Выбор кодировки(локали) терминала
+    std::cout.imbue(std::locale::global(rus_locale));
     std::cout << "В забеге удачно преодолели дистанцию (91,7%; 91,8%) участников.\r\n";
     std::cout << "Каково минимальное число участников?\r\n";
     while (!found)
@@ -21,7 +31,7 @@ int main(int argc, char* argv[])
         /* Проверяем, удовлетворяет ли это k верхней границе */
         if (k < r2 * n)
         {
-            std::cout << "Минимальное число участников (N):" << n;
+            std::cout << "Минимальное число участников (N):" << n << "\r\n";
             found = true;
         }
         else
