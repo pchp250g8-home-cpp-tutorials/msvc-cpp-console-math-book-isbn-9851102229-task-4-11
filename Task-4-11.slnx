@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="Task-4-11.txt" />
+  </Folder>
+  <Project Path="Task-4-11-en/Task-4-11-en.vcxproj" Id="b190ead8-6a32-4893-86ac-5a9428a3d583" />
+  <Project Path="Task-4-11-ru/Task-4-11.vcxproj" Id="386b8473-a58b-48fb-99bb-466cb131670a" />
+</Solution>
